@@ -1,4 +1,4 @@
-`/auth` _params_: Basic auth 
+`/auth` _headers_: Basic auth 
 ***
 `/refresh_token` _headers_: Authorization:token
 
